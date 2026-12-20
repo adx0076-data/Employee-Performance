@@ -1,4 +1,4 @@
-# Retail Data Platform
+# Employee-Performance
 
 An end-to-end data engineering project built with **Azure Databricks, PySpark, and Delta Lake** to transform retail operational data into clean, reliable, and analytics-ready datasets.
 
