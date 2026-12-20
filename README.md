@@ -41,5 +41,3 @@ Azure Databricks | PySpark | Python | Delta Lake | SQL | Power BI | Git & GitHub
 
 **Muhammad Adil Ali**
 
-BSc (Hons) Computer Science with Artificial Intelligence | First Class Honours
-
